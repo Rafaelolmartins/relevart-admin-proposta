@@ -1,0 +1,614 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#141416">
+<title>Relevart · Proposta do admin da operação</title>
+<meta name="description" content="Proposta de UX e UI para o admin que organiza a operação de impressão 3D da Relevart.">
+<link rel="icon" href="assets/monograma.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=Plus+Jakarta+Sans:wght@600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<a class="skip" href="#conteudo">Pular para o conteúdo</a>
+<header class="top"><div class="wrap"><img src="assets/logo-claro.svg" alt="Relevart · Design em relevo."><span class="tag">Proposta de admin<br>para a operação</span></div></header>
+<div class="hero"><div class="wrap">
+  <h1>Um admin que diz o que fazer agora</h1>
+  <p>Proposta para o admin da Relevart, pensada para a Gabi operar pelo celular durante o dia e para o Rafael acompanhar à noite.</p>
+  <p>A ideia central: o portal organiza, prepara e registra. A impressão começa no Bambu Handy ou no Bambu Studio. Cada tela deixa isso claro.</p>
+  <p class="meta">Proposta de 29/12/2026 · Não é o admin atual e não altera relevart.com.br.</p>
+</div>
+<svg class="layers" viewBox="0 0 200 200" aria-hidden="true"><g fill="#F5F3EF"><path d="M10 10h90l30 22H10z"/><path d="M10 42h80l30 22H10z"/><path d="M10 74h70l30 22H10z"/><path d="M10 106h90l40 40H100L70 128H10z"/><path d="M10 138h70l40 40H80L50 160H10z"/></g></svg>
+</div>
+<nav class="toc" aria-label="Seções da proposta"><div class="wrap">
+  <a href="#problema">Problema</a><a href="#decisoes">Decisões</a><a href="#jornadas">Jornadas</a><a href="#navegacao">Navegação</a><a href="#automatico">Avisos</a><a href="#bambu">Iniciar ou Bambu</a><a href="#telas">Telas</a><a href="#desktop">Desktop</a><a href="#numeros">Números</a><a href="#perguntas">Perguntas</a>
+</div></nav>
+
+<main id="conteudo">
+<section id="problema"><div class="wrap">
+  <h2>O que motivou a proposta</h2>
+  <p class="lead">Hoje de manhã, a Gabi mandou uma foto da janela “Adicionar à fila” do porta-copos e perguntou: <span class="quote">“Posso iniciar daqui?”</span></p>
+  <div class="diag">
+    <div><h3>O portal não imprime</h3><p>Ele organiza a fila, mas não manda o arquivo para a impressora. A impressão é disparada no Bambu Handy ou no Bambu Studio.</p></div>
+    <div><h3>A palavra confunde</h3><p>Na fila existe um botão “Iniciar”. Para quem opera, “iniciar” soa como começar a imprimir. O botão só muda o registro no portal.</p></div>
+    <div><h3>Tudo numa página só</h3><p>Estoque, fila, catálogo, sugestão, chat e integração ficam em abas da mesma página. No celular, achar a próxima tarefa dá trabalho.</p></div>
+  </div>
+</div></section>
+
+<section id="decisoes"><div class="wrap">
+  <h2>Decisões principais</h2>
+  <ol class="decisoes">
+    <li><strong>A primeira tela é “Hoje”, com uma próxima ação.</strong> Ao abrir o admin, a Gabi vê um único cartão dizendo o que fazer agora e por quê, e logo abaixo o que precisa dela.</li>
+    <li><strong>“Iniciar” vira “Preparar”.</strong> O portal usa “Preparar impressão” e “Pôr na fila”. “Imprimir” fica reservado para o Bambu Handy, o Bambu Studio ou o app da Snapmaker.</li>
+    <li><strong>A passagem para o Bambu tem checklist e confirmação.</strong> Depois de preparar, a pessoa confere placa, cores e carretel, imprime no app da impressora, volta e toca em “Já começou na impressora”.</li>
+    <li><strong>Cada impressão tem um estado que diz onde ela está.</strong> Na fila, preparada, aguardando início no Bambu, imprimindo, pronta para retirar, concluída ou falhou. O estado “aguardando início” evita achar que algo está imprimindo quando não está.</li>
+    <li><strong>A navegação do celular tem cinco abas fixas.</strong> Hoje, Impressoras, Pedidos, Estoque e Catálogo. Chat e Integração ficam em “Mais”, fora do caminho diário.</li>
+    <li><strong>Os avisos aparecem sozinhos em Hoje.</strong> Peça pronta para retirar, impressão preparada e não confirmada, carretel que não cobre a próxima impressão, insumo baixo e pedido com prazo de envio.</li>
+    <li><strong>O pedido vai até “enviado” dentro do admin.</strong> Cada pedido mostra três passos: imprimir ou separar, embalar e etiquetar, marcar como enviado. Se falta peça, o pedido entra na fila com prioridade de prazo.</li>
+    <li><strong>Colar um link cria um item para revisar, não uma impressão.</strong> O link fica guardado no item para abrir no Bambu Handy na hora de imprimir.</li>
+  </ol>
+  <div class="note-ex" style="margin-top:20px"><span class="ex">EXEMPLO</span><p>A Relevart ainda não tem vendas registradas para esta proposta. Todos os pedidos, horários, gramas e valores nas telas são fictícios e aparecem marcados como exemplo.</p></div>
+</div></section>
+
+<section id="jornadas"><div class="wrap">
+  <h2>Jornadas principais</h2>
+  <p class="lead">Cada jornada tem começo, passos e um fim claro: a pessoa sabe que terminou e qual é o próximo passo.</p>
+  <p class="legenda"><span><i style="background:#E6E2DA"></i>No portal</span><span><i style="background:#1F4E79"></i>No app da impressora</span><span><i style="background:#1E5631"></i>Fim da jornada</span></p>
+
+  <article class="jornada"><h3>1. Início do dia</h3><p class="quando">Quando chego à mesa de manhã, quero saber o que fazer primeiro, para colocar as impressoras para trabalhar sem perder tempo.</p>
+    <ol class="trilho">
+      <li><span class="n">1</span><div class="passo"><b>Abrir o admin em Hoje</b><span>A próxima ação já aparece no topo.</span></div></li>
+      <li><span class="n">2</span><div class="passo"><b>Retirar as peças que terminaram durante a noite</b><span>Hoje lista cada impressora com peça pronta.</span></div></li>
+      <li><span class="n">3</span><div class="passo"><b>Registrar “saiu certo” ou “deu falha”, com o consumo</b><span>O saldo do carretel é atualizado.</span></div></li>
+      <li><span class="n">4</span><div class="passo"><b>Tocar em “Preparar a próxima”</b><span>O portal mostra impressora, cores, slots e carretel.</span></div></li>
+      <li class="bambu"><span class="n">5</span><div class="passo"><b>Imprimir no Bambu Handy</b><span>A impressão começa no app da impressora.</span></div></li>
+      <li><span class="n">6</span><div class="passo"><b>Voltar e tocar em “Já começou na impressora”</b><span>O estado muda para “Imprimindo”.</span></div></li>
+      <li class="fim"><span class="n">✓</span><div class="passo"><b>Repetir até não haver impressora parada com fila</b></div></li>
+    </ol>
+    <p class="fim-claro">Fim: Hoje mostra “Tudo encaminhado” e a hora prevista da próxima peça pronta.</p>
+    <p class="exc"><b>Se algo falhou durante a noite:</b> a peça aparece primeiro, com o motivo a registrar e a opção de voltar para a fila.</p>
+  </article>
+
+  <article class="jornada"><h3>2. Troca de placa ou de cor</h3><p class="quando">Quando uma impressão termina, quero trocar a placa ou a cor sem errar, para a próxima peça sair certa.</p>
+    <ol class="trilho">
+      <li><span class="n">1</span><div class="passo"><b>O aviso “Pronta para retirar” aparece em Hoje</b></div></li>
+      <li><span class="n">2</span><div class="passo"><b>Retirar a peça e conferir se saiu boa</b></div></li>
+      <li><span class="n">3</span><div class="passo"><b>Registrar o resultado e o consumo</b></div></li>
+      <li><span class="n">4</span><div class="passo"><b>Ver o que muda para a próxima</b><span>O portal diz se precisa trocar cor, slot do AMS ou carretel. Na A1 Mini, diz qual carretel colocar.</span></div></li>
+      <li><span class="n">5</span><div class="passo"><b>Fazer a troca e marcar o checklist</b></div></li>
+      <li class="bambu"><span class="n">6</span><div class="passo"><b>Imprimir no Bambu Handy e confirmar no portal</b></div></li>
+      <li class="fim"><span class="n">✓</span><div class="passo"><b>A impressora aparece como “Imprimindo”</b></div></li>
+    </ol>
+    <p class="fim-claro">Fim: a próxima impressão está confirmada, ou a impressora fica livre de propósito porque a fila acabou.</p>
+    <p class="exc"><b>Se o carretel não basta:</b> o portal avisa antes da troca e sugere outro carretel da mesma cor, se houver.</p>
+  </article>
+
+  <article class="jornada"><h3>3. Fim do dia e turno da noite</h3><p class="quando">Quando termino o dia, quero deixar impressões longas rodando à noite, para as máquinas não ficarem paradas e ninguém precisar trocar peça de madrugada.</p>
+    <ol class="trilho">
+      <li><span class="n">1</span><div class="passo"><b>Abrir “Preparar o turno da noite” em Hoje</b><span>Aparece no fim da tarde.</span></div></li>
+      <li><span class="n">2</span><div class="passo"><b>Ver a sugestão por impressora</b><span>Impressões de 5 h ou mais, em ordem de lucro por hora, agrupando cores.</span></div></li>
+      <li><span class="n">3</span><div class="passo"><b>Conferir se a impressão termina antes da manhã</b><span>Se passar do horário de chegada, o portal avisa.</span></div></li>
+      <li><span class="n">4</span><div class="passo"><b>Preparar e passar pelo checklist</b></div></li>
+      <li class="bambu"><span class="n">5</span><div class="passo"><b>Imprimir no Bambu Handy e confirmar</b></div></li>
+      <li><span class="n">6</span><div class="passo"><b>Deixar um recado para a manhã, se precisar</b><span>Por exemplo: “trocar para PLA branco”.</span></div></li>
+      <li class="fim"><span class="n">✓</span><div class="passo"><b>Resumo do turno da noite</b></div></li>
+    </ol>
+    <p class="fim-claro">Fim: cada impressora mostra o que está imprimindo à noite e o que conferir de manhã. O Rafael vê o mesmo resumo no desktop.</p>
+  </article>
+
+  <article class="jornada"><h3>4. Do pedido ao envio</h3><p class="quando">Quando chega um pedido do Mercado Livre ou da Shopee, quero saber se tenho a peça e até quando enviar, para despachar no prazo.</p>
+    <ol class="trilho">
+      <li><span class="n">1</span><div class="passo"><b>O pedido aparece em Pedidos e, se o prazo é curto, em Hoje</b></div></li>
+      <li><span class="n">2</span><div class="passo"><b>Ver se a peça está pronta</b><span>Se não estiver, “Pôr na fila” já com o pedido ligado.</span></div></li>
+      <li><span class="n">3</span><div class="passo"><b>Quando a peça fica pronta, embalar</b><span>A lista de embalagem mostra os insumos do produto.</span></div></li>
+      <li><span class="n">4</span><div class="passo"><b>Imprimir e colar a etiqueta</b></div></li>
+      <li><span class="n">5</span><div class="passo"><b>Marcar como enviado</b></div></li>
+      <li class="fim"><span class="n">✓</span><div class="passo"><b>O pedido vai para “Enviados”</b></div></li>
+    </ol>
+    <p class="fim-claro">Fim: o pedido está em “Enviados” e sai da lista “A fazer”.</p>
+    <p class="exc"><b>Se a peça falhou e o prazo é hoje:</b> o pedido sobe para o topo de Hoje com o aviso de prazo.</p>
+  </article>
+
+  <article class="jornada"><h3>5. Colar um link e virar item na fila</h3><p class="quando">Quando encontro um modelo novo, quero colar o link e mandar imprimir, sem mexer em arquivo.</p>
+    <ol class="trilho">
+      <li><span class="n">1</span><div class="passo"><b>Em Catálogo, tocar em “Colar link”</b></div></li>
+      <li><span class="n">2</span><div class="passo"><b>Colar o link do MakerWorld ou da assinatura</b><span>Se o link não for de modelo, o portal explica e oferece cadastro à mão.</span></div></li>
+      <li><span class="n">3</span><div class="passo"><b>Revisar nome, impressora e quantidade</b><span>Tempo e gramas podem ficar para depois.</span></div></li>
+      <li><span class="n">4</span><div class="passo"><b>Tocar em “Pôr na fila”</b></div></li>
+      <li class="fim"><span class="n">✓</span><div class="passo"><b>O item aparece na fila com o link guardado</b></div></li>
+    </ol>
+    <p class="fim-claro">Fim: o item está na fila. Quando chegar a vez dele, “Preparar” mostra o link para abrir no Bambu Handy.</p>
+  </article>
+
+  <h3>Passo a passo do início do dia</h3>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Passo</th><th>Objetivo</th><th>O que a pessoa vê</th><th>Resultado</th><th>Se der errado</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Passo">1</td><td data-label="Objetivo">Saber por onde começar</td><td data-label="O que a pessoa vê">Cartão “Próxima ação”</td><td data-label="Resultado">Uma tarefa clara</td><td data-label="Se der errado">Sem internet: “Não deu para carregar” e “Tentar de novo”</td></tr>
+      <tr><td data-label="Passo">2</td><td data-label="Objetivo">Liberar a impressora</td><td data-label="O que a pessoa vê">Peça pronta e impressora</td><td data-label="Resultado">Placa livre</td><td data-label="Se der errado">Peça falhada: registrar falha</td></tr>
+      <tr><td data-label="Passo">3</td><td data-label="Objetivo">Manter o saldo certo</td><td data-label="O que a pessoa vê">Consumo já preenchido</td><td data-label="Resultado">Saldo atualizado</td><td data-label="Se der errado">Valor estranho: corrigir antes de salvar</td></tr>
+      <tr><td data-label="Passo">4</td><td data-label="Objetivo">Deixar tudo pronto</td><td data-label="O que a pessoa vê">Cores, slots, carretel</td><td data-label="Resultado">Estado “Aguardando início”</td><td data-label="Se der errado">Carretel insuficiente: aviso e alternativa</td></tr>
+      <tr><td data-label="Passo">5</td><td data-label="Objetivo">Começar a imprimir</td><td data-label="O que a pessoa vê">Instrução “Agora no Bambu Handy”</td><td data-label="Resultado">Impressora trabalhando</td><td data-label="Se der errado">Não começou: “Ainda não comecei” mantém o aviso</td></tr>
+      <tr><td data-label="Passo">6</td><td data-label="Objetivo">Fechar o ciclo</td><td data-label="O que a pessoa vê">“Já começou na impressora”</td><td data-label="Resultado">Estado “Imprimindo”</td><td data-label="Se der errado">Esqueceu de confirmar: lembrete em Hoje</td></tr>
+    </tbody>
+  </table></div>
+</div></section>
+
+<section id="navegacao"><div class="wrap">
+  <h2>Navegação pensada para o celular</h2>
+  <p class="lead">Cinco abas fixas na parte de baixo, ao alcance do polegar. Os nomes são os do dia a dia, não os do sistema.</p>
+  <div class="nav-map">
+    <div><b>Hoje</b><ul><li>Próxima ação</li><li>Precisa de você</li><li>Impressoras agora</li><li>Turno da noite</li></ul></div>
+    <div><b>Impressoras</b><ul><li>Uma seção por impressora</li><li>O que está imprimindo</li><li>Fila, com mover e reordenar</li><li>Preparar, concluir, falha</li></ul></div>
+    <div><b>Pedidos</b><ul><li>A fazer, por prazo</li><li>Embalar e etiquetar</li><li>Enviados</li></ul></div>
+    <div><b>Estoque</b><ul><li>Carretéis e saldo</li><li>Insumos</li><li>Lista de compras</li></ul></div>
+    <div><b>Catálogo</b><ul><li>Colar link</li><li>Produtos</li><li>Pôr na fila</li><li>Calendário sazonal</li></ul></div>
+  </div>
+  <p>A “Sugestão de produção” deixa de ser uma aba separada e passa a alimentar Hoje e o turno da noite. “Chat” e “Integração” ficam em “Mais”, dentro do cabeçalho, porque não fazem parte das tarefas de todo dia.</p>
+
+  <h3>Estados de uma impressão</h3>
+  <div class="row" style="gap:8px;margin:10px 0 16px">
+    <span class="pill p-fila">Na fila</span><span class="pill p-prep">Preparada</span><span class="pill p-esp">Aguardando início no Bambu</span><span class="pill p-imp">Imprimindo</span><span class="pill p-ret">Pronta para retirar</span><span class="pill p-ret">Concluída</span><span class="pill p-falha">Falhou</span>
+  </div>
+  <p class="small">Cada estado tem texto, e a bolinha muda de forma além da cor.</p>
+
+  <figure class="flow"><p class="small deslize">Deslize o diagrama para o lado para ver tudo.</p><svg viewBox="0 0 900 250" role="img" aria-labelledby="fh-t fh-d" font-family="Inter, sans-serif" font-size="15">
+<title id="fh-t">Fluxo do início do dia</title><desc id="fh-d">Abrir Hoje, ver a próxima ação, retirar peça pronta, registrar consumo ou falha, preparar a próxima, imprimir no Bambu Handy, confirmar que começou, e terminar quando todas as impressoras estão imprimindo ou a fila do dia acabou.</desc>
+<defs><marker id="ar" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#141416"/></marker></defs>
+<g fill="#fff" stroke="#8A857D" stroke-width="1.5">
+<rect x="10" y="30" width="120" height="60" rx="10"/><rect x="160" y="30" width="140" height="60" rx="10"/><rect x="330" y="30" width="140" height="60" rx="10"/><rect x="500" y="30" width="150" height="60" rx="10"/>
+<rect x="680" y="30" width="200" height="60" rx="10" fill="#E4EDF5" stroke="#1F4E79"/>
+<rect x="680" y="160" width="200" height="60" rx="10"/><rect x="400" y="160" width="240" height="60" rx="10" fill="#E1EFE5" stroke="#1E5631"/>
+</g>
+<g fill="#222226" text-anchor="middle">
+<text x="70" y="65">Abrir Hoje</text>
+<text x="230" y="58">Ver a próxima</text><text x="230" y="77">ação</text>
+<text x="400" y="58">Retirar peça</text><text x="400" y="77">e registrar</text>
+<text x="575" y="58">Preparar a</text><text x="575" y="77">próxima</text>
+<text x="780" y="55" fill="#1F4E79">Imprimir no</text><text x="780" y="75" fill="#1F4E79">Bambu Handy</text>
+<text x="780" y="185">Tocar “Já começou</text><text x="780" y="205">na impressora”</text>
+<text x="520" y="185" fill="#1E5631">Fim: impressoras ocupadas</text><text x="520" y="205" fill="#1E5631">ou fila do dia concluída</text>
+</g>
+<g stroke="#141416" stroke-width="2" fill="none" marker-end="url(#ar)">
+<path d="M130 60H156"/><path d="M300 60H326"/><path d="M470 60H496"/><path d="M650 60H676"/>
+<path d="M780 90V156"/><path d="M680 190H644"/>
+</g>
+<text x="790" y="128" font-size="13" fill="#56524D">volta ao portal</text>
+</svg><figcaption>Início do dia: do abrir o admin até todas as impressoras encaminhadas.</figcaption>
+    <details class="src"><summary>Ver o diagrama em mermaid</summary><pre><code>flowchart LR
+  A[Abrir Hoje] --> B[Ver a próxima ação]
+  B --> C[Retirar peça e registrar]
+  C --> D[Preparar a próxima]
+  D --> E[Imprimir no Bambu Handy]
+  E --> F[Tocar Já começou na impressora]
+  F --> G{Impressora parada com fila?}
+  G -- sim --> C
+  G -- não --> H[Fim: tudo encaminhado]</code></pre></details>
+  </figure>
+  <figure class="flow"><p class="small deslize">Deslize o diagrama para o lado para ver tudo.</p><svg viewBox="0 0 900 260" role="img" aria-labelledby="fp-t fp-d" font-family="Inter, sans-serif" font-size="15">
+<title id="fp-t">Fluxo do pedido até o envio</title><desc id="fp-d">Pedido chega, o portal verifica se há peça pronta; se não houver, entra na fila com prioridade de prazo; depois embalar e etiquetar, marcar enviado, e o fim é o pedido em Enviados.</desc>
+<defs><marker id="ar2" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="8" markerHeight="8" orient="auto"><path d="M0 0L10 5L0 10z" fill="#141416"/></marker></defs>
+<g fill="#fff" stroke="#8A857D" stroke-width="1.5">
+<rect x="10" y="100" width="130" height="60" rx="10"/><rect x="175" y="100" width="150" height="60" rx="10"/>
+<rect x="370" y="20" width="170" height="60" rx="10"/><rect x="370" y="180" width="170" height="60" rx="10"/>
+<rect x="585" y="100" width="140" height="60" rx="10"/><rect x="760" y="100" width="130" height="60" rx="10" fill="#E1EFE5" stroke="#1E5631"/>
+</g>
+<g fill="#222226" text-anchor="middle">
+<text x="75" y="128">Pedido chega</text><text x="75" y="147" font-size="13" fill="#56524D">ML ou Shopee</text>
+<text x="250" y="128">Tem peça</text><text x="250" y="147">pronta?</text>
+<text x="455" y="55">Separar peça</text>
+<text x="455" y="208">Pôr na fila com</text><text x="455" y="228">prioridade de prazo</text>
+<text x="655" y="128">Embalar e</text><text x="655" y="147">etiquetar</text>
+<text x="825" y="128" fill="#1E5631">Fim: enviado</text>
+</g>
+<g stroke="#141416" stroke-width="2" fill="none" marker-end="url(#ar2)">
+<path d="M140 130H171"/><path d="M325 120C345 120 345 50 366 50"/><path d="M325 140C345 140 345 210 366 210"/>
+<path d="M540 50C565 50 560 120 581 120"/><path d="M540 210C565 210 560 140 581 140"/><path d="M725 130H756"/>
+</g>
+<text x="338" y="80" font-size="13" fill="#56524D">sim</text><text x="338" y="185" font-size="13" fill="#56524D">não</text>
+</svg><figcaption>Do pedido ao envio.</figcaption>
+    <details class="src"><summary>Ver o diagrama em mermaid</summary><pre><code>flowchart LR
+  A[Pedido chega do ML ou Shopee] --> B{Tem peça pronta?}
+  B -- sim --> C[Separar peça]
+  B -- não --> D[Pôr na fila com prioridade de prazo]
+  D --> C
+  C --> E[Embalar e etiquetar]
+  E --> F[Marcar como enviado]
+  F --> G[Fim: pedido em Enviados]</code></pre></details>
+  </figure>
+</div></section>
+
+<section id="automatico"><div class="wrap">
+  <h2>O que aparece sem a pessoa pedir</h2>
+  <p class="lead">Os avisos ficam em “Precisa de você”, em Hoje, ordenados pelo que trava a operação primeiro. Cada aviso diz o que aconteceu e traz o botão para resolver.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Aviso</th><th>Quando aparece</th><th>Ação no aviso</th><th>De onde vem o dado</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Aviso">Pronta para retirar</td><td data-label="Quando aparece">Passou a hora prevista de término</td><td data-label="Ação no aviso">Registrar o que saiu</td><td data-label="De onde vem o dado">Hora de início confirmada + tempo estimado. É previsão, então o texto diz “prevista”.</td></tr>
+      <tr><td data-label="Aviso">Preparada, mas não confirmada</td><td data-label="Quando aparece">Ficou em “Aguardando início” por um tempo</td><td data-label="Ação no aviso">Já começou / Ainda não</td><td data-label="De onde vem o dado">Registro do próprio portal</td></tr>
+      <tr><td data-label="Aviso">Carretel pode não bastar</td><td data-label="Quando aparece">O saldo é menor que o consumo estimado da próxima impressão que usa a cor</td><td data-label="Ação no aviso">Ver estoque</td><td data-label="De onde vem o dado">Saldo calculado e gramas estimadas do arquivo</td></tr>
+      <tr><td data-label="Aviso">Insumo baixo</td><td data-label="Quando aparece">Alguém marcou “Baixo” ou “Acabou”</td><td data-label="Ação no aviso">Ver lista de compras</td><td data-label="De onde vem o dado">Marcação manual</td></tr>
+      <tr><td data-label="Aviso">Pedido com prazo de envio</td><td data-label="Quando aparece">Prazo é hoje ou amanhã</td><td data-label="Ação no aviso">Ver pedido</td><td data-label="De onde vem o dado">Pedido cadastrado com prazo</td></tr>
+      <tr><td data-label="Aviso">Impressora parada com fila</td><td data-label="Quando aparece">Impressora livre e há item na fila dela</td><td data-label="Ação no aviso">Preparar a próxima</td><td data-label="De onde vem o dado">Fila e estado da impressora</td></tr>
+      <tr><td data-label="Aviso">Falha registrada</td><td data-label="Quando aparece">Uma impressão foi marcada como falha</td><td data-label="Ação no aviso">Ver falha</td><td data-label="De onde vem o dado">Registro de quem opera</td></tr>
+      <tr><td data-label="Aviso">Turno da noite</td><td data-label="Quando aparece">No fim da tarde</td><td data-label="Ação no aviso">Preparar o turno da noite</td><td data-label="De onde vem o dado">Sugestão de produção</td></tr>
+      <tr><td data-label="Aviso">Produto de temporada</td><td data-label="Quando aparece">Perto de uma data do calendário sazonal de 2027</td><td data-label="Ação no aviso">Ver no catálogo</td><td data-label="De onde vem o dado">Calendário sazonal</td></tr>
+    </tbody>
+  </table></div>
+  <p>Para saber sozinho que uma peça terminou, o portal precisaria ler o estado da impressora. A documentação da Bambu Lab diz que o envio de status da impressora continua disponível para outras ferramentas, mas isso ainda precisa ser confirmado na integração atual. Até lá, o aviso usa a hora prevista.</p>
+</div></section>
+
+<section id="bambu"><div class="wrap">
+  <h2>“Posso iniciar daqui?”</h2>
+  <p class="lead">Resposta curta: daqui você prepara. A impressão começa no Bambu Handy. O portal passa a dizer isso em cada passo.</p>
+
+  <h3>Troca de palavras</h3>
+  <div class="renomear">
+    <div><s>Botão “Iniciar” na fila</s><span class="arr" aria-hidden="true">→</span><b>“Preparar impressão”</b></div>
+    <div><s>“Adicionar à fila”</s><span class="arr" aria-hidden="true">→</span><b>“Pôr na fila”</b></div>
+    <div><s>Estado “imprimindo” logo após “Iniciar”</s><span class="arr" aria-hidden="true">→</span><b>“Aguardando início no Bambu” até a confirmação</b></div>
+    <div><s>Nenhuma indicação de onde imprimir</s><span class="arr" aria-hidden="true">→</span><b>“Agora no Bambu Handy” com checklist</b></div>
+  </div>
+
+  <h3>Como fica a passagem</h3>
+  <ol class="trilho" style="max-width:720px">
+    <li><span class="n">1</span><div class="passo"><b>Preparar impressão</b><span>Escolher impressora e quantidade. O portal mostra cores, slots e carretel.</span></div></li>
+    <li><span class="n">2</span><div class="passo"><b>Checklist de passagem</b><span>Placa livre e limpa, cores nos slots indicados, carretel com filamento suficiente.</span></div></li>
+    <li class="bambu"><span class="n">3</span><div class="passo"><b>Imprimir no Bambu Handy</b><span>O portal mostra o nome do arquivo ou o link do modelo para achar no app. Na U1, o texto passa a ser “Imprimir no app da Snapmaker”.</span></div></li>
+    <li><span class="n">4</span><div class="passo"><b>“Já começou na impressora”</b><span>Só então o estado vira “Imprimindo” e a hora de início fica registrada.</span></div></li>
+    <li class="fim"><span class="n">✓</span><div class="passo"><b>A impressora aparece como “Imprimindo” em Hoje</b></div></li>
+  </ol>
+
+  <h3>O que a documentação da Bambu Lab diz</h3>
+  <div class="cols2">
+    <div class="fato"><h3>Fatos com fonte</h3><ul>
+      <li>O Bambu Studio envia o trabalho de impressão para impressoras vinculadas à conta, pela rede, e permite acompanhar, pausar e parar. Fonte: <a href="https://wiki.bambulab.com/en/software/bambu-studio/remote-control">Remote Control &amp; Monitoring, wiki da Bambu Lab</a>.</li>
+      <li>No Bambu Handy, dá para escolher um modelo e um perfil de impressão, escolher a impressora e tocar em “Print Now” para enviar o trabalho. Com AMS, o app sugere o slot de cada cor. Fonte: <a href="https://wiki.bambulab.com/en/makerworld/tutorials/printing-tutorial-on-bambu-handy">Printing Tutorial on Bambu Handy</a>.</li>
+      <li>A Bambu Lab anunciou um controle de autorização: iniciar impressão por outro software que não o Bambu Studio passa a exigir o Bambu Connect. A mesma página diz que o envio de status da impressora não é afetado. Fonte: <a href="https://wiki.bambulab.com/en/software/third-party-integration">Third-party Integration with Bambu Lab Products</a>.</li>
+      <li>O Bambu Connect é um programa de computador para Windows 10 ou mais recente e macOS 13 ou mais recente, com Linux “em desenvolvimento”. Ele tem um esquema de link <code>bambu-connect://import-file</code> que abre um arquivo 3MF pelo caminho no computador. Fonte: mesma página de integração.</li>
+      <li>O Bambu Local Server, voltado a empresas, lista início de impressão e leitura de status, mas o acesso ao kit de desenvolvimento depende de pedido e avaliação da Bambu Lab. Fonte: mesma página.</li>
+      <li>O modo desenvolvedor libera controle por outros programas, mas só funciona em rede local e desconecta a impressora da nuvem Bambu. Fonte: mesma página.</li>
+    </ul></div>
+    <div class="hip"><h3>O que não foi confirmado, e hipóteses</h3><ul>
+      <li><b>Link direto para o Bambu Handy:</b> não encontrei documentação oficial de um link que abra o Bambu Handy numa impressora ou modelo específico. Por isso a proposta não usa esse botão. No lugar, oferece “Copiar o nome do arquivo” ou o link do modelo.</li>
+      <li><b>Abrir o modelo no Handy a partir do link do MakerWorld:</b> há um pedido de usuários no fórum da Bambu Lab para que o site do MakerWorld abra o Handy no celular, o que sugere que isso não acontecia. Não serve como base para prometer esse atalho. <a href="https://forum.bambulab.com/t/when-on-a-phone-tablet-green-button-should-open-bambu-handy/95008">Fórum da Bambu Lab</a>.</li>
+      <li><b>Controle de autorização na A1 e na A1 Mini:</b> a página diz que ele começou na série X e viria para as séries P e A depois. Não confirmei em qual versão de firmware isso vale para as impressoras da Relevart.</li>
+      <li><b>Hipótese:</b> o portal poderia ler o status das impressoras para confirmar o início e o fim sozinho, já que o envio de status segue liberado. Precisa de teste técnico antes de entrar no desenho.</li>
+      <li><b>Hipótese:</b> o Bambu Connect poderia ajudar o Rafael no computador, mas não resolve o uso da Gabi no celular.</li>
+    </ul></div>
+  </div>
+  <p style="margin-top:16px"><b>Recomendação:</b> manter o início da impressão nos aplicativos oficiais e fazer o portal ser honesto sobre isso. Não recomendo modo desenvolvedor nem integrações não documentadas. Se um dia a Relevart quiser envio direto, o caminho oficial a avaliar é o Bambu Local Server, com pedido de acesso à Bambu Lab.</p>
+</div></section>
+
+<section id="telas"><div class="wrap">
+  <h2>Telas no celular</h2>
+  <p class="lead">Mockups em HTML e CSS, no tamanho de um celular. Os botões são ilustrativos.</p>
+  <div class="galeria">
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Hoje</p><span class="date">terça, exemplo</span></header>
+<div class="body">
+  <div class="next">
+    <p class="k">Próxima ação <span class="ex">EXEMPLO</span></p>
+    <p class="nt">Retire a peça da A1 Mini</p>
+    <p>Porta-copos Celtic terminou às 08:50. Depois, prepare a próxima da fila.</p>
+    <div class="btn">Registrar o que saiu</div>
+    <p class="why">Escolhida porque a impressora está parada com peça pronta.</p>
+  </div>
+  <p class="lbl" style="margin:8px 0 0;font-size:15px;color:var(--tinta)">Precisa de você</p>
+  <div class="aviso alerta"><span class="ic" aria-hidden="true">!</span><div><b>Preparada, mas ainda não confirmada</b><span>Plaquinhas pet na A1. Já começou no Bambu Handy? <u>Confirmar</u></span></div></div>
+  <div class="aviso erro"><span class="ic" aria-hidden="true">×</span><div><b>Pedido para enviar hoje</b><span>1 pedido do Mercado Livre com prazo de envio hoje. <u>Ver pedido</u> <span class="ex">EXEMPLO</span></span></div></div>
+  <div class="aviso alerta"><span class="ic" aria-hidden="true">!</span><div><b>Carretel pode não bastar</b><span>PLA branco: o saldo não cobre a próxima impressão da fila. <u>Ver estoque</u> <span class="ex">EXEMPLO</span></span></div></div>
+  <div class="card">
+    <p class="lbl">Impressoras agora <span class="ex">EXEMPLO</span></p>
+    <ul class="lista">
+      <li class="item"><b>A1 com AMS Lite</b><span class="pill p-esp">Aguardando início</span><span class="sub">Plaquinhas pet · preparada às 09:10</span></li>
+      <li class="item"><b>A1 Mini</b><span class="pill p-ret">Pronta para retirar</span><span class="sub">Porta-copos Celtic · terminou 08:50</span></li>
+      <li class="item"><b>Snapmaker U1</b><span class="pill p-fila">Chega em 05/01</span><span class="sub">Ainda não entra na fila</span></li>
+    </ul>
+  </div>
+  <div class="card">
+    <p class="lbl">Para o turno da noite <span class="ex">EXEMPLO</span></p>
+    <b>Vaso espiral · 6 h 10 min · A1</b>
+    <p class="hint">Impressões de 5 h ou mais ficam para a noite, para ninguém trocar peça de madrugada.</p>
+  </div>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Hoje</b><span>A próxima ação em relevo, depois o que precisa de atenção e o estado de cada impressora.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Impressoras</p></header>
+<div class="body">
+  <p class="hint">O portal organiza a fila. Quem começa a impressão é o Bambu Handy ou o Bambu Studio.</p>
+  <section class="imp" aria-label="A1 com AMS Lite">
+    <header><div><b>A1 com AMS Lite</b><small>4 cores · mesa de 256 mm</small></div><span class="pill p-imp">Imprimindo</span></header>
+    <div class="in">
+      <div><b>Plaquinhas pet · 3 un.</b> <span class="ex">EXEMPLO</span><div class="prog" role="img" aria-label="Progresso informado: exemplo"><i style="width:62%"></i></div><small class="hint">Termina por volta de 11:40 · confirmado por Gabi às 09:18</small></div>
+      <p class="lbl" style="margin:4px 0 0">Próximas na fila <span class="ex">EXEMPLO</span></p>
+      <div class="fila-item"><span class="pos">1</span><div>Chaveiros com nome · 5 un.<small>PLA preto e branco · 1 h 20 min</small></div><span class="mover" role="img" aria-label="Mover chaveiros">≡</span></div>
+      <div class="fila-item"><span class="pos">2</span><div>Porta-vela · 2 un.<small>PLA terracota · 2 h 05 min</small></div><span class="mover" role="img" aria-label="Mover porta-vela">≡</span></div>
+      <div class="btn sec">Preparar a próxima</div>
+    </div>
+  </section>
+  <section class="imp" aria-label="A1 Mini">
+    <header><div><b>A1 Mini</b><small>1 cor · mesa de 180 mm</small></div><span class="pill p-ret">Pronta para retirar</span></header>
+    <div class="in">
+      <b>Porta-copos Celtic · 4 un. <span class="ex">EXEMPLO</span></b>
+      <div class="row"><div class="btn">Registrar o que saiu</div></div>
+      <p class="lbl" style="margin:4px 0 0">Próxima na fila <span class="ex">EXEMPLO</span></p>
+      <div class="fila-item"><span class="pos">1</span><div>Saboneteiras Japandi · 2 un.<small>PLA areia · 1 h 45 min</small></div><span class="mover" role="img" aria-label="Mover saboneteiras">≡</span></div>
+    </div>
+  </section>
+  <section class="imp" aria-label="Snapmaker U1">
+    <header><div><b>Snapmaker U1</b><small>4 cabeças · mesa de 270 mm</small></div><span class="pill p-fila">Chega em 05/01</span></header>
+    <div class="in"><p class="hint" style="margin:0">Entra na fila a partir de 05/01/2027. A impressão dela começa no app da Snapmaker.</p></div>
+  </section>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Impressoras e fila</b><span>Uma seção por impressora, com o estado, o que está imprimindo e a fila. O aviso no topo lembra onde a impressão começa.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><span class="back" aria-hidden="true">‹</span><p class="ttl" style="font-size:20px">Preparar impressão</p></header>
+<div class="body">
+  <div class="steps" aria-label="Passo 2 de 3: passagem para o Bambu"><i class="on"></i><i class="on"></i><i></i><span>2 de 3</span></div>
+  <div class="card">
+    <p class="lbl">Vai imprimir <span class="ex">EXEMPLO</span></p>
+    <b style="font-size:18px">Chaveiros com nome · 5 un.</b>
+    <p class="hint">A1 com AMS Lite · cerca de 1 h 20 min · 38 g</p>
+    <div class="slots" style="margin-top:10px" aria-label="Slots do AMS">
+      <div class="slot"><i style="background:#1b1b1b"></i>A1 · preto</div>
+      <div class="slot"><i style="background:#f4f1ea"></i>A2 · branco</div>
+      <div class="slot"><i style="background:#e6e2da"></i>A3 · vazio</div>
+      <div class="slot"><i style="background:#e6e2da"></i>A4 · vazio</div>
+    </div>
+  </div>
+  <div>
+    <p class="lbl" style="font-size:15px;color:var(--tinta)">Antes de ir para a impressora</p>
+    <ul class="check">
+      <li class="ok"><span class="box" aria-hidden="true">✓</span><div>A placa está livre e limpa<small>A peça anterior já foi retirada</small></div></li>
+      <li class="ok"><span class="box" aria-hidden="true">✓</span><div>As cores estão nos slots indicados<small>Preto no A1, branco no A2</small></div></li>
+      <li><span class="box" aria-hidden="true"></span><div>O carretel tem filamento suficiente<small>PLA branco: confira o saldo <span class="ex">EXEMPLO</span></small></div></li>
+    </ul>
+  </div>
+  <div class="handoff">
+    <p class="ht">Agora no Bambu Handy</p>
+    <p style="margin:0 0 10px;font-size:15px">Abra o Bambu Handy, escolha <b>Chaveiros com nome</b> e toque em imprimir lá. O portal não envia o arquivo para a impressora.</p>
+    <div class="btn azul">Copiar o nome do arquivo</div>
+    <p class="hint" style="margin-top:8px">Ou abra o Bambu Studio no computador.</p>
+  </div>
+  <div class="btn">Já começou na impressora</div>
+  <div class="row"><div class="btn sec">Ainda não comecei</div></div>
+</div></div><figcaption><b>Preparar impressão e passagem para o Bambu</b><span>Checklist, bloco “Agora no Bambu Handy” e a confirmação “Já começou na impressora”.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><span class="back" aria-hidden="true">‹</span><p class="ttl" style="font-size:20px">Registrar o que saiu</p></header>
+<div class="body">
+  <div class="card"><p class="lbl">A1 Mini · terminou 08:50 <span class="ex">EXEMPLO</span></p><b style="font-size:18px">Porta-copos Celtic · 4 un.</b></div>
+  <div class="seg" role="group" aria-label="Como terminou"><span class="on">Saiu certo</span><span>Deu falha</span></div>
+  <div class="field"><label>Quantas peças saíram boas</label><div class="stepper"><span aria-hidden="true">−</span><b>4</b><span aria-hidden="true">+</span><span class="hint" style="white-space:nowrap">de 4</span></div></div>
+  <div class="field"><label>Filamento usado (gramas)</label><div class="input">46 g</div><p class="hint">Já vem preenchido com a estimativa do arquivo. Troque se a balança mostrar outro valor. <span class="ex">EXEMPLO</span></p></div>
+  <div class="field"><label>Carretel usado</label><div class="input"><span><i class="sw" style="background:#2e6b4f"></i>PLA verde · saldo 612 g</span><span aria-hidden="true">⌄</span></div></div>
+  <div class="card" style="background:var(--marfim)"><p class="lbl">Depois de salvar</p><span class="hint" style="color:var(--tinta)">O saldo do carretel é atualizado e a próxima da fila aparece para preparar.</span></div>
+  <div class="btn">Salvar e liberar a impressora</div>
+</div></div><figcaption><b>Concluir com consumo</b><span>“Saiu certo” já vem escolhido. O consumo vem preenchido com a estimativa e pode ser corrigido.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><span class="back" aria-hidden="true">‹</span><p class="ttl" style="font-size:20px">Registrar o que saiu</p></header>
+<div class="body">
+  <div class="card"><p class="lbl">A1 com AMS Lite <span class="ex">EXEMPLO</span></p><b style="font-size:18px">Cúpula Bubble · 1 un.</b></div>
+  <div class="seg" role="group" aria-label="Como terminou"><span>Saiu certo</span><span class="on">Deu falha</span></div>
+  <div class="field"><span class="lbl" style="font-size:15px;color:var(--tinta);font-weight:600">O que aconteceu</span>
+    <div class="chips"><span class="on">Soltou da mesa</span><span>Faltou filamento</span><span>Fio embolado</span><span>Outro</span></div></div>
+  <div class="field"><label>Filamento gasto até a falha (gramas)</label><div class="input ph">Ex.: 22</div><p class="hint">Mesmo a peça falhada gasta filamento. Conte esse gasto no saldo.</p></div>
+  <div class="aviso info"><span class="ic" aria-hidden="true">i</span><div><b>Foto da falha (opcional)</b><span>Ajuda o Rafael a ver o problema à noite.</span></div></div>
+  <div class="card"><label style="display:flex;gap:10px;align-items:center;min-height:44px;font-weight:600"><span class="box" style="width:26px;height:26px;border:2px solid var(--carvao);border-radius:6px;background:var(--carvao);color:var(--marfim);display:grid;place-items:center">✓</span>Colocar de volta na fila para imprimir de novo</label></div>
+  <div class="btn">Salvar falha</div>
+</div></div><figcaption><b>Registrar falha</b><span>Motivo em botões simples, gasto até a falha e opção de voltar para a fila.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Pedidos</p></header>
+<div class="body">
+  <div class="chips" aria-label="Filtrar pedidos"><span class="on">A fazer</span><span>Enviados</span><span>Todos</span></div>
+  <p class="hint" style="margin:0">Ordenados pelo prazo de envio. <span class="ex">EXEMPLO</span></p>
+  <article class="card" style="border-color:var(--vermelho-tx)">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>Pedido 1042 · Mercado Livre</b><span class="pill p-falha">Enviar hoje</span></div>
+    <p class="hint">Plaquinhas pet · 1 un. · personalizada “Thor”</p>
+    <ol style="margin:8px 0 10px;padding-left:20px;font-size:15px">
+      <li>Peça pronta ✓</li><li><b>Embalar e etiquetar</b></li><li>Marcar como enviado</li>
+    </ol>
+    <div class="btn">Marcar como embalado</div>
+  </article>
+  <article class="card">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>Pedido 1043 · Shopee</b><span class="pill p-esp">Enviar até amanhã</span></div>
+    <p class="hint">Porta-copos Celtic · 2 un.</p>
+    <ol style="margin:8px 0 10px;padding-left:20px;font-size:15px">
+      <li><b>Imprimir</b> · está na fila da A1 Mini</li><li>Embalar e etiquetar</li><li>Marcar como enviado</li>
+    </ol>
+    <div class="btn sec">Ver na fila</div>
+  </article>
+  <article class="card">
+    <div style="display:flex;justify-content:space-between;gap:8px;align-items:center"><b>Pedido 1044 · Mercado Livre</b><span class="pill p-prep">Embalado</span></div>
+    <p class="hint">Chaveiro com nome · 1 un.</p>
+    <div class="btn sec">Marcar como enviado</div>
+  </article>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Pedidos e expedição</b><span>Por prazo de envio, com os três passos de cada pedido.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Estoque</p></header>
+<div class="body">
+  <div class="seg" role="group" aria-label="Tipo de estoque"><span class="on">Carretéis</span><span>Insumos</span></div>
+  <div class="aviso alerta"><span class="ic" aria-hidden="true">!</span><div><b>PLA branco pode acabar</b><span>O saldo não cobre a próxima impressão que usa essa cor. <span class="ex">EXEMPLO</span></span></div></div>
+  <p class="lbl" style="margin:4px 0 0">Precisa de atenção primeiro <span class="ex">EXEMPLO</span></p>
+  <div class="spool"><span class="reel" style="border-color:#e9e6df"></span><div><b>PLA branco</b><small>Na A1, slot A2</small><div class="bar low"><i style="width:12%"></i></div></div><div class="grams">84 g<small>saldo</small></div></div>
+  <div class="spool"><span class="reel" style="border-color:#1b1b1b"></span><div><b>PLA preto</b><small>Na A1, slot A1</small><div class="bar"><i style="width:55%"></i></div></div><div class="grams">540 g<small>saldo</small></div></div>
+  <div class="spool"><span class="reel" style="border-color:#2e6b4f"></span><div><b>PLA verde</b><small>Guardado</small><div class="bar"><i style="width:62%"></i></div></div><div class="grams">612 g<small>saldo</small></div></div>
+  <div class="spool"><span class="reel" style="border-color:#b5653a"></span><div><b>PETG terracota</b><small>Guardado</small><div class="bar"><i style="width:80%"></i></div></div><div class="grams">790 g<small>saldo</small></div></div>
+  <p class="hint">O saldo é o peso inicial menos o consumo registrado em cada impressão, inclusive nas falhas.</p>
+  <div class="btn sec">Adicionar carretel</div>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Estoque: carretéis</b><span>Quem precisa de atenção vem primeiro. Saldo em gramas.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Estoque</p></header>
+<div class="body">
+  <div class="seg" role="group" aria-label="Tipo de estoque"><span>Carretéis</span><span class="on">Insumos</span></div>
+  <div class="aviso alerta"><span class="ic" aria-hidden="true">!</span><div><b>Etiquetas térmicas acabando</b><span>Marcado como baixo pela Gabi. <span class="ex">EXEMPLO</span></span></div></div>
+  <ul class="lista">
+    <li class="item"><b>Etiquetas térmicas</b><span class="pill p-esp">Baixo</span><span class="sub">Usadas em todo envio</span></li>
+    <li class="item"><b>Sacos a vácuo</b><span class="pill p-ret">Tem</span></li>
+    <li class="item"><b>Argolas de chaveiro</b><span class="pill p-ret">Tem</span></li>
+    <li class="item"><b>Cola</b><span class="pill p-ret">Tem</span></li>
+    <li class="item"><b>Plástico bolha</b><span class="pill p-ret">Tem</span></li>
+  </ul>
+  <p class="hint">Sem contagem automática: quem opera marca “Tem”, “Baixo” ou “Acabou” quando percebe.</p>
+  <div class="card"><p class="lbl">Lista de compras</p><b>Etiquetas térmicas</b><p class="hint">O Rafael vê esta lista quando entra à noite.</p></div>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Estoque: insumos</b><span>Marcação simples “Tem”, “Baixo” ou “Acabou”, e lista de compras.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Catálogo</p></header>
+<div class="body">
+  <div class="card" style="background:var(--carvao);color:var(--marfim);border-color:var(--carvao)">
+    <b style="font-family:var(--display);font-size:18px">Colar link do modelo</b>
+    <p style="margin:4px 0 10px;font-size:14px;color:#E6E2DA">Cole o link do MakerWorld ou da assinatura. O portal cria um item para revisar.</p>
+    <div class="btn" style="background:var(--marfim);color:var(--carvao);border-color:var(--marfim)">Colar link</div>
+  </div>
+  <div class="field"><label for="busca-cat">Buscar produto</label><div class="input ph" id="busca-cat">Nome do produto</div></div>
+  <p class="lbl" style="margin:4px 0 0">15 produtos-piloto · ordem de lucro por hora</p>
+  <ul class="lista">
+    <li class="item"><b>Plaquinhas pet</b><span class="btn sm sec">Pôr na fila</span><span class="sub">A1 · várias cores</span></li>
+    <li class="item"><b>Porta-copos Celtic</b><span class="btn sm sec">Pôr na fila</span><span class="sub">A1 Mini · 1 cor</span></li>
+    <li class="item"><b>Chaveiros com nome</b><span class="btn sm sec">Pôr na fila</span><span class="sub">A1 · 2 cores</span></li>
+    <li class="item"><b>Porta-vela</b><span class="btn sm sec">Pôr na fila</span><span class="sub">A1 Mini</span></li>
+    <li class="item"><b>Vaso espiral</b><span class="btn sm sec">Pôr na fila</span><span class="sub">A1 · impressão longa, vai para a noite</span></li>
+  </ul>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Catálogo com colar link</b><span>O link fica em destaque no topo. “Pôr na fila” substitui “Adicionar à fila”.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><span class="back" aria-hidden="true">‹</span><p class="ttl" style="font-size:20px">Revisar modelo</p></header>
+<div class="body">
+  <div class="field"><label>Link colado</label><div class="input" style="font-size:14px;overflow:hidden"><span style="white-space:nowrap;overflow:hidden;text-overflow:ellipsis">makerworld.com/models/exemplo…</span><span class="pill p-ret">Link válido</span></div></div>
+  <div class="field"><label>Nome do item</label><div class="input">Organizador de mesa</div><p class="hint">Se o portal não conseguir ler o nome do link, escreva aqui. <span class="ex">EXEMPLO</span></p></div>
+  <div class="field"><label>Impressora</label><div class="input"><span>A1 com AMS Lite</span><span aria-hidden="true">⌄</span></div><p class="hint">Confira se a peça cabe na mesa.</p></div>
+  <div class="row">
+    <div class="field"><label>Quantidade</label><div class="stepper"><span aria-hidden="true">−</span><b>1</b><span aria-hidden="true">+</span></div></div>
+  </div>
+  <div class="field"><label>Tempo e gramas</label><div class="input ph">Preencher depois de abrir no Bambu</div><p class="hint">Pode ficar em branco. O item entra como “falta revisar”.</p></div>
+  <div class="aviso info"><span class="ic" aria-hidden="true">i</span><div><b>O link fica guardado no item</b><span>Na hora de imprimir, abra o link no Bambu Handy.</span></div></div>
+  <div class="btn">Pôr na fila da A1</div>
+  <div class="btn sec">Salvar só no catálogo</div>
+</div></div><figcaption><b>Revisar o modelo do link</b><span>Poucos campos obrigatórios. Tempo e gramas podem ficar para depois.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Pedidos</p></header>
+<div class="body">
+  <div class="chips"><span class="on">A fazer</span><span>Enviados</span><span>Todos</span></div>
+  <div class="empty">
+    <svg class="glyph" viewBox="0 0 56 56" fill="none" stroke="#141416" stroke-width="2.5" aria-hidden="true"><path d="M8 20l20-9 20 9v18l-20 9-20-9z"/><path d="M8 20l20 9 20-9M28 29v18"/></svg>
+    <b>Nenhum pedido para fazer</b>
+    <p>Quando chegar um pedido do Mercado Livre ou da Shopee, ele aparece aqui com o prazo de envio.</p>
+    <div class="btn sec" style="width:auto">Adicionar pedido à mão</div>
+  </div>
+  <p class="hint">Estado vazio</p>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Estado vazio: Pedidos</b><span>Diz o que vai aparecer ali e oferece adicionar um pedido à mão.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><span class="back" aria-hidden="true">‹</span><p class="ttl" style="font-size:20px">Colar link</p></header>
+<div class="body">
+  <div class="field"><label>Link do modelo</label><div class="input" style="border-color:var(--vermelho-tx);box-shadow:0 0 0 1px var(--vermelho-tx)">shopee.com.br/produto-exemplo</div></div>
+  <div class="aviso erro" role="alert"><span class="ic" aria-hidden="true">×</span><div><b>Esse link não parece ser de um modelo 3D</b><span>Cole o link da página do modelo no MakerWorld ou na assinatura. Se preferir, cadastre o item à mão.</span></div></div>
+  <div class="btn">Tentar outro link</div>
+  <div class="btn sec">Cadastrar à mão</div>
+  <div class="aviso erro" role="alert" style="margin-top:12px"><span class="ic" aria-hidden="true">×</span><div><b>Não deu para salvar</b><span>O portal não respondeu. O que você preencheu continua aqui. Tente salvar de novo.</span></div></div>
+  <div class="btn sec">Salvar de novo</div>
+  <p class="hint">Estado de erro</p>
+</div></div><figcaption><b>Estado de erro</b><span>Link que não é de modelo, e falha ao salvar sem perder o que foi preenchido.</span></figcaption></figure>
+    <figure class="tela"><div class="phone"><div class="statusbar" aria-hidden="true"><span>9:41</span><span>▮▮▮</span></div>
+<header class="appbar"><p class="ttl">Hoje</p></header>
+<div class="body" aria-busy="true">
+  <div class="skel big"></div>
+  <div class="skel" style="width:60%"></div>
+  <div class="card"><div class="skel" style="width:80%;margin-bottom:8px"></div><div class="skel" style="width:50%"></div></div>
+  <div class="card"><div class="skel" style="width:70%;margin-bottom:8px"></div><div class="skel" style="width:40%"></div></div>
+  <p class="hint" role="status">Carregando o dia…</p>
+  <p class="hint">Estado de carregando. Se passar de alguns segundos, aparece “Não deu para carregar” com o botão “Tentar de novo”.</p>
+</div><nav class="tabbar" aria-label="Navegação principal do admin"><span class="on" aria-current="page"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 11l9-7 9 7v9a1 1 0 0 1-1 1h-5v-6H9v6H4a1 1 0 0 1-1-1z"/></svg>Hoje</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="4" y="3" width="16" height="6" rx="1"/><path d="M7 9v6h10V9M5 15h14v6H5z"/></svg>Impressoras</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 7l9-4 9 4v10l-9 4-9-4z"/><path d="M3 7l9 4 9-4M12 11v10"/></svg>Pedidos</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="12" cy="12" r="8"/><circle cx="12" cy="12" r="2.5"/><path d="M12 4v3"/></svg>Estoque</span><span class=""><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><rect x="3" y="3" width="7" height="7" rx="1"/><rect x="14" y="3" width="7" height="7" rx="1"/><rect x="3" y="14" width="7" height="7" rx="1"/><rect x="14" y="14" width="7" height="7" rx="1"/></svg>Catálogo</span></nav></div><figcaption><b>Estado carregando: Hoje</b><span>O espaço dos cartões já fica reservado, com o texto “Carregando o dia…”.</span></figcaption></figure>
+  </div>
+</div></section>
+
+<section id="desktop"><div class="wrap">
+  <h2>Visão desktop para o Rafael</h2>
+  <p class="lead">À noite, o Rafael vê numa tela só o que aconteceu no dia, o que está imprimindo, as falhas e o que comprar. As mesmas abas do celular viram um menu lateral.</p>
+  <div class="desktop" role="img" aria-label="Visão desktop do admin para o Rafael, com números de exemplo">
+  <div class="chrome"><i></i><i></i><i></i><span style="margin-left:8px">Admin Relevart · Visão da noite</span></div>
+  <div class="dgrid">
+    <aside class="dside"><img src="assets/logo-claro.svg" alt="Relevart"><span class="on">Hoje</span><span>Impressoras</span><span>Pedidos</span><span>Estoque</span><span>Catálogo</span><span>Números</span><span class="sec">Mais: Chat · Integração</span></aside>
+    <div class="dmain">
+      <div style="display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap"><p class="ttl">Visão da noite</p><span class="small">O que a Gabi registrou hoje <span class="ex">EXEMPLO</span></span></div>
+      <div class="kpis">
+        <div class="kpi"><small>Pedidos enviados hoje <span class="ex">EXEMPLO</span></small><b>3</b><small>1 ainda dentro do prazo</small></div>
+        <div class="kpi"><small>Impressões concluídas <span class="ex">EXEMPLO</span></small><b>7</b><small>1 com falha</small></div>
+        <div class="kpi"><small>Horas de máquina <span class="ex">EXEMPLO</span></small><b>14 h</b><small>somando as impressoras</small></div>
+        <div class="kpi"><small>Para comprar</small><b>1</b><small>Etiquetas térmicas</small></div>
+      </div>
+      <div class="dprinters">
+        <div class="imp"><header><div><b>A1 com AMS Lite</b></div><span class="pill p-imp">Imprimindo</span></header><div class="in"><b>Vaso espiral <span class="ex">EXEMPLO</span></b><div class="prog"><i style="width:20%"></i></div><small class="hint">Turno da noite · termina de madrugada</small></div></div>
+        <div class="imp"><header><div><b>A1 Mini</b></div><span class="pill p-imp">Imprimindo</span></header><div class="in"><b>Organizador ORGANIO <span class="ex">EXEMPLO</span></b><div class="prog"><i style="width:45%"></i></div><small class="hint">Turno da noite</small></div></div>
+        <div class="imp"><header><div><b>Snapmaker U1</b></div><span class="pill p-fila">Chega em 05/01</span></header><div class="in"><small class="hint">Sem fila até a chegada.</small></div></div>
+      </div>
+      <div class="dcols">
+        <div class="card"><p class="lbl">Falhas registradas <span class="ex">EXEMPLO</span></p><table style="min-width:0"><thead><tr><th>Peça</th><th>Impressora</th><th>Motivo</th><th>Voltou à fila</th></tr></thead><tbody><tr><td>Cúpula Bubble</td><td>A1</td><td>Soltou da mesa</td><td>Sim</td></tr></tbody></table></div>
+        <div class="card"><p class="lbl">Pendências para amanhã</p><ul class="lista"><li class="item"><b>PLA branco</b><span class="pill p-esp">Comprar</span></li><li class="item"><b>Pedido 1043 · Shopee</b><span class="pill p-esp">Enviar amanhã</span></li></ul></div>
+      </div>
+    </div>
+  </div>
+</div>
+  <p class="small">Visão resumida com dados de exemplo.</p>
+</div></section>
+
+<section id="numeros"><div class="wrap">
+  <h2>Números, qualidade e falhas</h2>
+  <p class="lead">Poucos números, todos tirados do que foi registrado na operação. Sem vendas reais ainda, nada aqui é calculado.</p>
+  <div class="tablewrap"><table>
+    <thead><tr><th>Número</th><th>Como é calculado</th><th>Para que serve</th></tr></thead>
+    <tbody>
+      <tr><td data-label="Número">Pedidos enviados no prazo</td><td data-label="Como é calculado">Pedidos marcados como enviados até o prazo, sobre o total</td><td data-label="Para que serve">Ver se a expedição está em dia</td></tr>
+      <tr><td data-label="Número">Horas de máquina por dia</td><td data-label="Como é calculado">Soma do tempo entre “Já começou” e o registro de conclusão</td><td data-label="Para que serve">Ver se as impressoras ficam ocupadas, que é a prioridade do Ano 1</td></tr>
+      <tr><td data-label="Número">Lucro por hora real</td><td data-label="Como é calculado">Lucro do produto dividido pelo tempo real registrado</td><td data-label="Para que serve">Comparar com o lucro por hora estimado do catálogo</td></tr>
+      <tr><td data-label="Número">Taxa de falha</td><td data-label="Como é calculado">Impressões marcadas como falha, sobre o total de impressões</td><td data-label="Para que serve">Achar produto, cor ou impressora com problema</td></tr>
+      <tr><td data-label="Número">Filamento perdido em falhas</td><td data-label="Como é calculado">Soma das gramas registradas nas falhas</td><td data-label="Para que serve">Ver o custo das falhas</td></tr>
+    </tbody>
+  </table></div>
+  <p>Na parte de qualidade, cada falha guarda motivo, impressora, produto e foto opcional. Uma lista simples de falhas repetidas ajuda a decidir o que ajustar.</p>
+</div></section>
+
+<section id="estilo"><div class="wrap">
+  <h2>Direção visual</h2>
+  <p class="lead">A proposta usa a identidade da Relevart: carvão e marfim, o monograma em camadas e as fontes do site.</p>
+  <div class="diag">
+    <div><h3>Cores</h3><p>Carvão #141416, tinta #222226, marfim #F5F3EF, pedra #E6E2DA. Azul de passagem #1F4E79 para tudo que acontece no app da impressora. Âmbar, verde e vermelho só para avisos, sempre com texto.</p></div>
+    <div><h3>Tipografia</h3><p>Plus Jakarta Sans nos títulos e Inter no texto, as mesmas do site da Relevart.</p></div>
+    <div><h3>Relevo</h3><p>O cartão da próxima ação tem camadas deslocadas atrás, como as camadas de uma impressão e o monograma. É o único elemento decorativo.</p></div>
+  </div>
+  <h3>Acessibilidade</h3>
+  <ul>
+    <li>Contraste de texto conferido para WCAG AA.</li>
+    <li>Foco de teclado visível, com contorno azul de 3 px.</li>
+    <li>Botões e abas com pelo menos 44 px de altura.</li>
+    <li>Animações desligadas quando o celular pede menos movimento.</li>
+    <li>Estados com texto e forma, não só cor.</li>
+    <li>Linguagem simples, sem termos técnicos.</li>
+  </ul>
+</div></section>
+
+<section id="perguntas"><div class="wrap">
+  <h2>Perguntas em aberto</h2>
+  <div class="perguntas">
+    <div><h3>Para a Gabi</h3><ol>
+      <li>Quando você abre o admin, qual é a primeira coisa que procura?</li>
+      <li>Você imprime pelo Bambu Handy no celular ou pelo Bambu Studio no computador?</li>
+      <li>Os pedidos do Mercado Livre e da Shopee chegam onde hoje? Você gostaria de cadastrar cada pedido no admin ou prefere só a lista de envio?</li>
+      <li>Como você sabe hoje que um insumo está acabando?</li>
+      <li>Você pesa as peças ou confia na estimativa de gramas do arquivo?</li>
+      <li>O tamanho dos botões e das letras está bom no seu celular?</li>
+    </ol></div>
+    <div><h3>Para o Rafael</h3><ol>
+      <li>A integração atual já lê o status das impressoras? Isso permitiria confirmar início e fim sem toque.</li>
+      <li>Os pedidos podem vir automaticamente dos marketplaces ou entram à mão?</li>
+      <li>Qual horário conta como “fim da tarde” para mostrar o turno da noite, e a que horas a Gabi chega de manhã?</li>
+      <li>A Snapmaker U1 vai seguir o mesmo fluxo de preparar e confirmar, pelo app da Snapmaker?</li>
+      <li>O chat com o Grok continua no admin? Ele poderia ajudar a cadastrar um link colado.</li>
+      <li>Quais mudanças entram primeiro: a troca de “Iniciar” por “Preparar” e a tela Hoje?</li>
+    </ol></div>
+  </div>
+</div></section>
+</main>
+<footer><div class="wrap">Relevart · Design em relevo. Proposta de design, sem efeito sobre o admin atual. Dados marcados como <span class="ex">EXEMPLO</span> são fictícios.</div></footer>
+</body>
+</html>
